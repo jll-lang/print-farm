@@ -1,0 +1,8 @@
+printers.json
+password.txt
+origin.txt
+app.old.py
+venv/
+__pycache__/
+users.txt
+secret.txt
